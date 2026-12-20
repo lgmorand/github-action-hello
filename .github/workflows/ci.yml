@@ -2,6 +2,7 @@ name: CI - Test Action
 
 on:
   push:
+  pull_request:
   workflow_dispatch:
 
 jobs:
@@ -9,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
       
       - name: Run a one-line script
         uses: ./ # Uses an action in the root directory
