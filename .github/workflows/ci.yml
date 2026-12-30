@@ -16,4 +16,3 @@ jobs:
         uses: ./ # Uses an action in the root directory
         with:
           firstname: 'louis-guillaume'
-          lastname: 'morand'
