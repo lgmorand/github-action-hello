@@ -9,9 +9,9 @@ inputs: # liste des paramètres d'entrées
     description: 'firstname of the person' # (mandatory) 
     required: true # (mandatory) tells if parameter is mandatory or not
   lastname: # (mandatory) name of parameter
-    description: 'lastname of the person' # (mandatory) 
+    description: 'lastname of the person' # (mandatory)
     required: true # (mandatory) tells if parameter is mandatory or not
     default: "Jane"
 branding:
   icon: 'message-circle'  
-  color: 'orange' 
+  color: 'orange'
