@@ -16,5 +16,5 @@ Simple hello world action as a sample
 - uses: lgmorand/github-action-hello@v2
   with:
     firstname: jean
-    firstname2: marie
+    lastname: morand
 ```
